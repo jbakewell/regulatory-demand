@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RDS Opportunity",
+  "type": "object",
+  "required": [
+    "opportunity_id",
+    "source_event_id",
+    "need_type",
+    "title",
+    "evidence",
+    "buyability",
+    "score"
+  ],
+  "properties": {
+    "opportunity_id": {
+      "type": "string"
+    },
+    "source_event_id": {
+      "type": "string"
+    },
+    "applicant": {
+      "type": "string"
+    },
+    "facility": {
+      "type": "string"
+    },
+    "permit_number": {
+      "type": "string"
+    },
+    "event_type": {
+      "enum": [
+        "new_application",
+        "variation",
+        "decision",
+        "enforcement",
+        "other"
+      ]
+    },
+    "need_type": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "geography": {
+      "type": "object"
+    },
+    "timing": {
+      "type": "object"
+    },
+    "buyability": {
+      "enum": [
+        "unappointed",
+        "likely_unappointed",
+        "uncertain",
+        "recurring",
+        "appointed",
+        "completed",
+        "internal"
+      ]
+    },
+    "named_providers": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "document_id",
+          "page",
+          "claim"
+        ]
+      }
+    },
+    "score": {
+      "type": "object",
+      "required": [
+        "total",
+        "explicitness",
+        "buyability",
+        "timing",
+        "supplier_fit",
+        "commercial_significance"
+      ]
+    },
+    "model_version": {
+      "type": "string"
+    },
+    "prompt_version": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

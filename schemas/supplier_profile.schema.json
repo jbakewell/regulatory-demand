@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RDS Supplier Profile",
+  "type": "object",
+  "required": [
+    "supplier_id",
+    "legal_name",
+    "capabilities",
+    "contact_policy"
+  ],
+  "properties": {
+    "supplier_id": {
+      "type": "string"
+    },
+    "legal_name": {
+      "type": "string"
+    },
+    "website": {
+      "type": "string"
+    },
+    "legal_form": {
+      "type": "string"
+    },
+    "capabilities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "capability",
+          "evidence_url"
+        ]
+      }
+    },
+    "accreditations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "target_sectors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "territories": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "exclusions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "contact_policy": {
+      "type": "object",
+      "properties": {
+        "preferred_corporate_email": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "automated_outbound_allowed": {
+          "type": "boolean"
+        },
+        "reason": {
+          "type": "string"
+        }
+      }
+    },
+    "profile_confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}
