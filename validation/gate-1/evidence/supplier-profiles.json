@@ -1,0 +1,179 @@
+[
+  {
+    "supplier_id": "SUP-CES", "legal_name": "CES Environmental Instruments Ltd.", "website": "https://cesei.co.uk/", "legal_form": "Active private limited company; company 02970174",
+    "capabilities": [
+      {"capability": "MCERTS periodic stack emissions testing", "evidence_url": "https://cesei.co.uk/"},
+      {"capability": "BS EN 14181 testing and CEMS supply/service", "evidence_url": "https://cesei.co.uk/"}
+    ],
+    "accreditations": ["UKAS", "MCERTS", "ISO 9001", "BS EN 14181"], "target_sectors": ["industrial permit holders", "combustion and process operators"], "territories": ["United Kingdom; boundary to confirm"], "exclusions": ["Do not infer laboratory chemistry, LDAR, odour or abatement"],
+    "contact_policy": {"preferred_corporate_email": "enquiries@cesei.co.uk", "automated_outbound_allowed": false, "reason": "Founder approval and outbound controls pending"}, "profile_confidence": 0.95, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-CEM-SOLUTIONS", "legal_name": "CEM Solutions (UK) Ltd", "website": "https://www.cemsolutions.co.uk/", "legal_form": "Active private limited company; company 08052863",
+    "capabilities": [
+      {"capability": "CEMS installation, calibration, service and repair", "evidence_url": "https://www.cemsolutions.co.uk/"},
+      {"capability": "Analyser hire and UK-wide support", "evidence_url": "https://www.cemsolutions.co.uk/contact-us/"}
+    ],
+    "accreditations": ["Supplier states MCERTS-certified CEMS products"], "target_sectors": ["power", "biomass", "waste incineration", "quarries", "foundries"], "territories": ["United Kingdom"], "exclusions": ["Manual MCERTS stack-test-house status not evidenced"],
+    "contact_policy": {"preferred_corporate_email": "info@cemsolutions.co.uk", "automated_outbound_allowed": false, "reason": "Founder approval and outbound controls pending"}, "profile_confidence": 0.94, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-PROTEA", "legal_name": "Protea Limited", "website": "https://www.protea.ltd.uk/", "legal_form": "Active private limited company; company 03234376",
+    "capabilities": [
+      {"capability": "Extractive and in-situ CEMS", "evidence_url": "https://www.protea.ltd.uk/"},
+      {"capability": "FTIR and portable gas analysers, rental, DAHS and support", "evidence_url": "https://www.protea.ltd.uk/enquiries"}
+    ],
+    "accreditations": ["SafeContractor", "Supplier states MCERTS recertification for atmosDAHS"], "target_sectors": ["stack emissions", "marine", "process gas", "carbon capture"], "territories": ["United Kingdom", "international"], "exclusions": ["Independent accredited stack testing not evidenced"],
+    "contact_policy": {"preferred_corporate_email": "sales@protea.ltd.uk", "automated_outbound_allowed": false, "reason": "Founder approval and product-certificate check pending"}, "profile_confidence": 0.94, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-OLFASENSE", "legal_name": "Olfasense UK Ltd", "website": "https://www.olfasense.com/uk/", "legal_form": "Active private limited company; company 02900894",
+    "capabilities": [
+      {"capability": "Odour analysis, emission testing, impact assessment and control advice", "evidence_url": "https://www.olfasense.com/environmental-odour-management/"},
+      {"capability": "Dust and bioaerosol monitoring", "evidence_url": "https://www.olfasense.com/uk/"}
+    ],
+    "accreditations": ["UKAS-accredited odour laboratories", "Supplier states MCERTS odour emission testing"], "target_sectors": ["waste", "industrial permitting", "odour-regulated facilities"], "territories": ["United Kingdom", "Ireland", "international"], "exclusions": ["Do not infer broad CEMS integration"],
+    "contact_policy": {"preferred_corporate_email": "uk@olfasense.com", "automated_outbound_allowed": false, "reason": "Founder approval and accreditation-scope check pending"}, "profile_confidence": 0.95, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-ANCHEM", "legal_name": "Anchem Laboratories Limited", "website": "https://www.anchem.co.uk/", "legal_form": "Active private limited company; company 04768038",
+    "capabilities": [
+      {"capability": "MCERTS stack emissions monitoring", "evidence_url": "https://www.anchem.co.uk/content/home.html"},
+      {"capability": "Chemical analysis, occupational hygiene and LEV testing", "evidence_url": "https://www.anchem.co.uk/content/home.html"}
+    ],
+    "accreditations": ["UKAS", "ISO 17020", "ISO 17025", "MCERTS"], "target_sectors": ["industrial", "commercial", "public sector"], "territories": ["Territory not verified"], "exclusions": ["Do not infer CEMS supply or abatement"],
+    "contact_policy": {"preferred_corporate_email": "info@anchem.co.uk", "automated_outbound_allowed": false, "reason": "Founder approval and territory/schedule check pending"}, "profile_confidence": 0.92, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-TURNKEY", "legal_name": "Turnkey Instruments Limited", "website": "https://turnkey-instruments.com/", "legal_form": "Active private limited company; company 02178981",
+    "capabilities": [
+      {"capability": "Air-quality, dust, particulate and gas monitoring instruments", "evidence_url": "https://turnkey-instruments.com/"},
+      {"capability": "Instrument service and calibration", "evidence_url": "https://turnkey-instruments.com/"}
+    ],
+    "accreditations": ["ISO 9001:2015", "Supplier states MCERTS standards for selected PM monitors"], "target_sectors": ["air quality", "mining", "quarrying", "construction", "local authorities"], "territories": ["United Kingdom", "international distribution"], "exclusions": ["No manual MCERTS stack-test-house evidence"],
+    "contact_policy": {"preferred_corporate_email": "sales@turnkey-instruments.com", "automated_outbound_allowed": false, "reason": "Founder approval and product certificate check pending"}, "profile_confidence": 0.92, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-ALKALI", "legal_name": "Alkali Environmental Limited", "website": "https://alkaliconsultants.com/", "legal_form": "Active private limited company; company 11309998",
+    "capabilities": [
+      {"capability": "MCERTS stack testing and emissions monitoring", "evidence_url": "https://alkaliconsultants.com/contact"},
+      {"capability": "Air quality, odour, noise, permitting and compliance", "evidence_url": "https://alkaliconsultants.com/contact"}
+    ],
+    "accreditations": ["Supplier states UKAS and MCERTS"], "target_sectors": ["energy from waste", "manufacturing", "chemicals", "waste", "power"], "territories": ["United Kingdom"], "exclusions": ["Domain differs from inception record; verify brand mapping"],
+    "contact_policy": {"preferred_corporate_email": "info@alkaliconsultants.com", "automated_outbound_allowed": false, "reason": "Hold for domain and accreditation verification plus founder approval"}, "profile_confidence": 0.82, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-ATESTA", "legal_name": "Atesta Limited", "website": "https://envirocare.org/atesta/", "legal_form": "Active private limited company; company 10337734; acquired by Cura Terrae OH and Emissions Testing",
+    "capabilities": [{"capability": "Stack emissions testing expertise", "evidence_url": "https://envirocare.org/atesta/"}],
+    "accreditations": [], "target_sectors": ["permitted industrial sites"], "territories": ["United Kingdom"], "exclusions": ["Duplicate-prospect risk with SUP-CURA-OH", "Do not use atesta.com without verification"],
+    "contact_policy": {"preferred_corporate_email": null, "automated_outbound_allowed": false, "reason": "Hold for acquisition deduplication and founder review"}, "profile_confidence": 0.82, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-CURA-OH", "legal_name": "Cura Terrae OH and Emissions Testing Limited", "website": "https://envirocare.org/", "legal_form": "Active private limited company; company 02942918; former name Envirocare Technical Consultancy Limited",
+    "capabilities": [
+      {"capability": "MCERTS stack testing and BS EN 14181 QAL2/AST", "evidence_url": "https://envirocare.org/service-category/emissions-testing/"},
+      {"capability": "LDAR, odour, bioaerosol, temporary CEM and CEMS service", "evidence_url": "https://envirocare.org/insights/stack-testing-mcerts-monitoring/"}
+    ],
+    "accreditations": ["UKAS", "MCERTS"], "target_sectors": ["waste", "incineration", "combustion", "industrial processes"], "territories": ["United Kingdom"], "exclusions": ["Deduplicate Atesta before outreach"],
+    "contact_policy": {"preferred_corporate_email": null, "automated_outbound_allowed": false, "reason": "Generic mailbox and founder approval pending"}, "profile_confidence": 0.94, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-ECL", "legal_name": "Environmental Compliance Limited", "website": "https://www.ecl.world/", "legal_form": "Active private limited company; company 04249446",
+    "capabilities": [
+      {"capability": "UKAS/MCERTS air monitoring and stack emissions testing", "evidence_url": "https://www.ecl.world/"},
+      {"capability": "Environmental monitoring, permitting and compliance support", "evidence_url": "https://www.ecl.world/environmental-compliance-support/"}
+    ],
+    "accreditations": ["Supplier states UKAS and MCERTS"], "target_sectors": ["industrial", "commercial", "public sector"], "territories": ["United Kingdom", "international"], "exclusions": ["Do not infer CEMS equipment supply"],
+    "contact_policy": {"preferred_corporate_email": "info@ecl.world", "automated_outbound_allowed": false, "reason": "Founder approval and accreditation-scope check pending"}, "profile_confidence": 0.94, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-OPERATIONAL", "legal_name": "Operational (UK) Limited", "website": "https://www.operationalgroup.com/", "legal_form": "Active private limited company; company 02589285",
+    "capabilities": [
+      {"capability": "Air-pollution-control equipment and service", "evidence_url": "https://www.operationalgroup.com/contact/"},
+      {"capability": "RTO, ESP, carbon adsorber, scrubber and biofilter support", "evidence_url": "https://www.operationalgroup.com/contact/"}
+    ],
+    "accreditations": [], "target_sectors": ["manufacturing", "dryers", "kilns", "furnaces", "solvent systems"], "territories": ["United Kingdom"], "exclusions": ["MCERTS/UKAS test-house status not evidenced", "Domain changed from inception record"],
+    "contact_policy": {"preferred_corporate_email": "uk@operational.net", "automated_outbound_allowed": false, "reason": "Hold for capability and founder review"}, "profile_confidence": 0.75, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-IRIS", "legal_name": "IRIS Emissions Services Limited", "website": "https://www.irisesl.com/", "legal_form": "Limited company wording observed; Companies House identity not verified",
+    "capabilities": [
+      {"capability": "CEMS and Procal analyser service, calibration and commissioning", "evidence_url": "https://www.irisesl.com/services/"},
+      {"capability": "Pre-QAL2/AST functionality testing, training and equipment supply", "evidence_url": "https://www.irisesl.com/products"}
+    ],
+    "accreditations": [], "target_sectors": ["industrial CEMS", "marine EGCS"], "territories": ["United Kingdom", "international"], "exclusions": ["Legal identity and generic email unresolved", "UKAS/MCERTS status not evidenced"],
+    "contact_policy": {"preferred_corporate_email": null, "automated_outbound_allowed": false, "reason": "Hard hold until corporate identity is verified and founder approves"}, "profile_confidence": 0.62, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-CODEL", "legal_name": "CODEL International Limited", "website": "https://www.codel.co.uk/", "legal_form": "Active company evidence found; company 01606652; overview page still to pin",
+    "capabilities": [
+      {"capability": "CEMS gas, dust and flow instrumentation", "evidence_url": "https://www.codel.co.uk/"},
+      {"capability": "Process-control and tunnel monitoring", "evidence_url": "https://www.codel.co.uk/"}
+    ],
+    "accreditations": ["TUV certification entries for selected systems"], "target_sectors": ["combustion plant", "FGD", "SCR/SNCR", "dust collection", "tunnels"], "territories": ["United Kingdom", "international"], "exclusions": ["Do not infer manual stack testing", "Pin Companies House overview"],
+    "contact_policy": {"preferred_corporate_email": "sales@codel.co.uk", "automated_outbound_allowed": false, "reason": "Founder approval and legal overview check pending"}, "profile_confidence": 0.86, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-ENVEA", "legal_name": "ENVEA UK Ltd", "website": "https://www.envea.global/", "legal_form": "Active private limited company; company 02514486; former name PCME Limited",
+    "capabilities": [
+      {"capability": "Continuous particulate, flue-gas velocity and dust-leak monitoring", "evidence_url": "https://shapa.co.uk/members/PCME.php"},
+      {"capability": "Industrial process and ambient monitoring instrumentation", "evidence_url": "https://envea.global/who-we-are/"}
+    ],
+    "accreditations": ["Supplier/trade source states selected UK MCERTS and TUV approvals"], "target_sectors": ["industrial processes", "air quality", "emissions monitoring"], "territories": ["United Kingdom", "international"], "exclusions": ["Do not infer manual stack testing"],
+    "contact_policy": {"preferred_corporate_email": "contact.gb@envea.global", "automated_outbound_allowed": false, "reason": "Founder approval and product-scope check pending"}, "profile_confidence": 0.92, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-CURA-AIR", "legal_name": "Cura Terrae Air Limited", "website": "https://www.et.co.uk/", "legal_form": "Active private limited company; company 01726773; former Enviro Technology Services names",
+    "capabilities": [
+      {"capability": "Air-quality and CEMS systems integration", "evidence_url": "https://www.et.co.uk/contact-us/"},
+      {"capability": "Equipment sale, lease, installation, commissioning and data management", "evidence_url": "https://cura-terrae.com/cura-terrae-acquires-enviro-technology-services-ltd/"}
+    ],
+    "accreditations": [], "target_sectors": ["local authorities", "industry", "research", "government"], "territories": ["United Kingdom"], "exclusions": ["Use current legal name, not PLC wording", "Current brand preference to confirm"],
+    "contact_policy": {"preferred_corporate_email": "air@cura-terrae.com", "automated_outbound_allowed": false, "reason": "Founder approval and brand check pending"}, "profile_confidence": 0.9, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-GASMET", "legal_name": "Gasmet Technologies (UK) Ltd", "website": "https://www.gasmet.com/", "legal_form": "UK corporate subsidiary wording observed; Companies House identity not verified",
+    "capabilities": [
+      {"capability": "FTIR gas analysis, CEMS and continuous mercury monitoring", "evidence_url": "https://www.gasmet.com/products/service/"},
+      {"capability": "Dioxin and portable/mobile analysers with UK support", "evidence_url": "https://www.gasmet.com/contact-us/"}
+    ],
+    "accreditations": [], "target_sectors": ["industrial emissions", "gas analysis", "CEMS", "research"], "territories": ["United Kingdom"], "exclusions": ["Companies House identity and product certifications unresolved"],
+    "contact_policy": {"preferred_corporate_email": "contact.uk@gasmet.com", "automated_outbound_allowed": false, "reason": "Hard hold until corporate identity is verified and founder approves"}, "profile_confidence": 0.7, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-NOXPROTEKT", "legal_name": "NOxProtekt Ltd", "website": "https://noxprotekt.co.uk/", "legal_form": "Active private limited company; company 10792748",
+    "capabilities": [
+      {"capability": "SCR design, supply, installation and support for NOx abatement", "evidence_url": "https://noxprotekt.co.uk/about/"},
+      {"capability": "Medium-combustion and emergency-generator emissions control", "evidence_url": "https://noxprotekt.co.uk/faqs/"}
+    ],
+    "accreditations": [], "target_sectors": ["power generation", "medium combustion", "hospitals", "water treatment", "grid support"], "territories": ["United Kingdom; exact boundary to confirm"], "exclusions": ["Not a monitoring test house"],
+    "contact_policy": {"preferred_corporate_email": "enquiries@noxprotekt.co.uk", "automated_outbound_allowed": false, "reason": "No high-confidence abatement opportunity in accepted set; founder approval pending"}, "profile_confidence": 0.92, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-SIGNAL", "legal_name": "Signal Group Limited", "website": "https://signal-group.com/", "legal_form": "Active private limited company; company 01369865",
+    "capabilities": [
+      {"capability": "VOC/THC FID, NOx, ammonia and gas analysers", "evidence_url": "https://signal-group.com/faqs/"},
+      {"capability": "Complete CEMS and sample-handling systems", "evidence_url": "https://signal-group.com/"}
+    ],
+    "accreditations": ["Supplier states MCERTS-certified S4 SOLAR CEMNEX system"], "target_sectors": ["industrial emissions", "process control", "environmental compliance", "research"], "territories": ["United Kingdom", "international"], "exclusions": ["Do not infer manual stack testing", "Generic mailbox to confirm on supplier-owned page"],
+    "contact_policy": {"preferred_corporate_email": null, "automated_outbound_allowed": false, "reason": "Contact route and founder approval pending"}, "profile_confidence": 0.88, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-ELEMENT", "legal_name": "Element Materials Technology Environmental UK Limited", "website": "https://www.element.com/", "legal_form": "Active private limited company; company 11371415",
+    "capabilities": [
+      {"capability": "CEMS calibration, temporary MCERTS systems and EN 14181 support", "evidence_url": "https://www.element.com/environmental-testing/air-quality-testing/cems-emissions-monitoring"},
+      {"capability": "UKAS/MCERTS stack testing and specialist emissions laboratories", "evidence_url": "https://www.element.com/environmental-testing/air-quality-testing/cems-emissions-monitoring"}
+    ],
+    "accreditations": ["Supplier states UKAS and MCERTS"], "target_sectors": ["energy from waste", "power", "pharmaceutical", "manufacturing", "chemicals"], "territories": ["United Kingdom", "Ireland", "international"], "exclusions": ["Enterprise sales cycle", "No generic UK environmental mailbox verified"],
+    "contact_policy": {"preferred_corporate_email": null, "automated_outbound_allowed": false, "reason": "Use contact form only after founder approval"}, "profile_confidence": 0.94, "updated_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "supplier_id": "SUP-SOCOTEC", "legal_name": "SOCOTEC UK Limited", "website": "https://www.socotec.co.uk/", "legal_form": "Active private limited company; company 02880501",
+    "capabilities": [
+      {"capability": "MCERTS stack testing and EN 14181 CEMS calibration", "evidence_url": "https://www.socotec.co.uk/our-services/stack-emissions-monitoring-and-testing"},
+      {"capability": "FTIR, commissioning, abatement efficiency, LDAR, laboratory and modelling support", "evidence_url": "https://www.socotec.co.uk/our-services/stack-emissions-monitoring-and-testing"}
+    ],
+    "accreditations": ["Supplier states MCERTS", "ISO 17025/UKAS analytical services"], "target_sectors": ["energy from waste", "power", "cement", "chemicals", "metals", "landfill gas"], "territories": ["United Kingdom"], "exclusions": ["Enterprise sales cycle", "Generic inbox not verified"],
+    "contact_policy": {"preferred_corporate_email": null, "automated_outbound_allowed": false, "reason": "Use contact form only after founder approval"}, "profile_confidence": 0.95, "updated_at": "2026-08-29T00:00:00Z"
+  }
+]
